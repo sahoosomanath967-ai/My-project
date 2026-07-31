@@ -1,0 +1,12 @@
+const accountId = 123456;
+const accountnumber = 542210510001817;
+let accountEmail = "web.bocket@gmail.com";
+var accountPassword = "123456";
+accountCity = "New York";
+let accountState;
+console.log(accountId);
+console.log(accountnumber);
+console.log(accountEmail);
+console.log(accountPassword);
+console.log(accountCity);
+console.log(accountState);
